@@ -10,7 +10,7 @@ The GPALexp package can conduct GPAL by importing and calling internally impleme
 
 
 - It must be possible to enumerate through whole design candidates. Each candidate should be uniquely identified as a N-dimensional coordinate. The number of candidates should be finite.    
-
+<br>
 
 
 Also, the experiments should be conducted using Python programming language and external packages (e.g. PsychoPy) stemming from Python. **The experimental code should meet the following criteria.**
@@ -26,5 +26,5 @@ Also, the experiments should be conducted using Python programming language and 
 
 - If reproducibility should be ensured, the code must support random seed selection. This can be done with a ‘seed()’ function in Python's ‘random’ module.
 
-
+<br>
 We will assume that the users have already implemented codes for their own experiments, and we aim to incorporate GPAL in those experiments with the GPALexp package.
