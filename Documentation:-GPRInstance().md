@@ -1,4 +1,4 @@
-`GPRInstance()` can take at most 7 parameters, and 6 of them (excluding the last one, random_state) should be fed to function properly. It creates and returns the kernel object and the GP regressor object defined with the kernel. The name of parameters, each with supported type and default value, is specified in the table below.
+`GPRInstance()` can take at most 7 parameters, and 6 of them (excluding the last one, `random_state`) should be fed to function properly. It creates and returns the kernel object and the GP regressor object defined with the kernel. The name of parameters, each with supported type and default value, is specified in the table below.
 
 <div align="center">
 
