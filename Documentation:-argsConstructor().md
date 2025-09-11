@@ -64,8 +64,66 @@
       </tr>
       <tr>
         <td align="center"> <code>constant_value_bounds</code></td>
-        <td align="center">pair of non-negative floats<br>str: <code>"fixed"</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
         <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td rowspan="2" align="center"> <code>DotProduct</code> <br>(1)</td>
+        <td align="center"><code>sigma_0</code></td>
+        <td align="center">non-negative float</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>sigma_0_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td rowspan="4" align="center"> <code>ExpSineSquared</code> <br>(2)</td>
+        <td align="center"><code>length_scale</code></td>
+        <td align="center">positive float</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"><code>periodicity</code></td>
+        <td align="center">positive float</td>
+        <td align="center">1.0</td>
+      <\tr>
+      <tr>
+        <td align="center"> <code>length_scale_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      <tr>  
+        <td align="center"> <code>periodicity_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td rowspan="2" align="center"> <code>Exponentiation</code> <br>(3)</td>
+        <td align="center"><code>kernel</code></td>
+        <td align="center"><code>Kernel</code></td>
+        <td align="center">None</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>exponent</code></td>
+        <td align="center">float</td>
+        <td align="center">None</td>
+      </tr>
+      <tr>
+        <td rowspan="3" align="center"> <code>Matern</code> <br>(4)</td>
+        <td align="center"><code>length_scale</code></td>
+        <td align="center">positive float<br>1D positive numpy array</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>length_scale_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>nu</code></td>
+        <td align="center"> positive float</td>
+        <td align="center"> 1.5</td>
       </tr>
     </table>
 
