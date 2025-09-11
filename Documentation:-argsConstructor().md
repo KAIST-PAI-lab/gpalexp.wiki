@@ -142,7 +142,7 @@
         <td align="center">"linear"</td>
       <tr>  
         <td align="center"> <code>pairwise_kernel_kwargs</code></td>
-        <td align="center">dict<sup><a href="#fn5" id="ref5">2</a></sup></td>
+        <td align="center">dict<sup><a href="#fn5" id="ref5">5</a></sup></td>
         <td align="center">None</td>
       </tr>
       <tr>
