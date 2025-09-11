@@ -88,7 +88,7 @@
         <td align="center"><code>periodicity</code></td>
         <td align="center">positive float</td>
         <td align="center">1.0</td>
-      <\tr>
+      </tr>
       <tr>
         <td align="center"> <code>length_scale_bounds</code></td>
         <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
@@ -124,6 +124,69 @@
         <td align="center"> <code>nu</code></td>
         <td align="center"> positive float</td>
         <td align="center"> 1.5</td>
+      </tr>
+      <tr>
+        <td rowspan="4" align="center"> <code>PairwiseKernel</code> <br>(5)</td>
+        <td align="center"><code>gamma</code></td>
+        <td align="center">positive float</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"><code>gamma_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>metric</code></td>
+        <td align="center">str<br><code>callable</code></td>
+        <td align="center">"linear"</td>
+      <tr>  
+        <td align="center"> <code>pairwise_kernel_kwargs</code></td>
+        <td align="center">dict</td>
+        <td align="center">None</td>
+      </tr>
+      <tr>
+        <td rowspan="2" align="center"> <code>RBF</code> <br>(6)</td>
+        <td align="center"><code>length_scale</code></td>
+        <td align="center">positive float<br> 1D positive numpy array</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>length_scale_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td rowspan="4" align="center"> <code>RationalQuadratic</code> <br>(7)</td>
+        <td align="center"><code>length_scale</code></td>
+        <td align="center">positive float</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>alpha</code></td>
+        <td align="center"> positive float </td>
+        <td align="center"> 1.0 </td>
+      </tr>  
+      <tr>
+        <td align="center"><code>length_scale_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td align="center"><code>alpha_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
+      </tr>
+      <tr>
+        <td rowspan="2" align="center"> <code>WhiteKernel</code> <br>(8)</td>
+        <td align="center"><code>noise_level</code></td>
+        <td align="center">positive float</td>
+        <td align="center">1.0</td>
+      </tr>
+      <tr>
+        <td align="center"> <code>noise_level_bounds</code></td>
+        <td align="center">Non-negative <code>Tuple[float, float]</code><br>str: <code>"fixed"</code></td>
+        <td align="center">(1e-5, 1e5)</td>
       </tr>
     </table>
 
