@@ -199,7 +199,7 @@
   columns of <code>data_record</code> decremented by one. Here the <code>data_record</code> is the 3rd input value of 
   <code>gpal_optimize()</code>.</sup>
 
-  <sup><a name="fn3">3</a> The allowed values for ‘metric’ parameter are specified in the following <a href=https://scikit-learn.org/stable/modules/generated/sklearn.gaussian_process.kernels.PairwiseKernel.html#sklearn.gaussian_process.kernels.PairwiseKernel, target="parent">link</a></sup>
+  <sup><a name="fn3">3</a> The allowed values for ‘metric’ parameter are specified in the following <a href=https://scikit-learn.org/stable/modules/generated/sklearn.gaussian_process.kernels.PairwiseKernel.html#sklearn.gaussian_process.kernels.PairwiseKernel, target="self">link</a></sup>
 
   <sup><a name="fn4">4</a> If a callable function is assigned for <code>metric</code>, the function is called on every pair 
   of rows from <code>data_record[:, :-1]</code>. The return value should be a distance between the input pair.</sup>
