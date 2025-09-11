@@ -101,7 +101,7 @@
       <tr>
         <td rowspan="2" align="center"> <code>Exponentiation</code> <br>(3)</td>
         <td align="center"><code>kernel</code></td>
-        <td align="center"><code>Kernel</code></td>
+        <td align="center"><code>Kernel</code><sup><a href="#fn1" id="ref1">1</a></sup></td>
         <td align="center">None</td>
       </tr>
       <tr>
@@ -112,7 +112,7 @@
       <tr>
         <td rowspan="3" align="center"> <code>Matern</code> <br>(4)</td>
         <td align="center"><code>length_scale</code></td>
-        <td align="center">positive float<br>1D positive numpy array</td>
+        <td align="center">positive float<br>1D positive numpy array<sup><a href="#fn2" id="ref2">2</a></sup></td>
         <td align="center">1.0</td>
       </tr>
       <tr>
@@ -137,18 +137,18 @@
         <td align="center">(1e-5, 1e5)</td>
       </tr>
       <tr>
-        <td align="center"> <code>metric</code></td>
-        <td align="center">str<br><code>callable</code></td>
+        <td align="center"> <code>metric</code><sup><a href="#fn3" id="ref3">3</a></sup></td>
+        <td align="center">str<br><code>callable</code><sup><a href="#fn4" id="ref4">4</a></sup></td>
         <td align="center">"linear"</td>
       <tr>  
         <td align="center"> <code>pairwise_kernel_kwargs</code></td>
-        <td align="center">dict</td>
+        <td align="center">dict<sup><a href="#fn5" id="ref5">2</a></sup></td>
         <td align="center">None</td>
       </tr>
       <tr>
         <td rowspan="2" align="center"> <code>RBF</code> <br>(6)</td>
         <td align="center"><code>length_scale</code></td>
-        <td align="center">positive float<br> 1D positive numpy array</td>
+        <td align="center">positive float<br> 1D positive numpy array<sup><a href="#fn6" id="ref6">6</a></sup></td>
         <td align="center">1.0</td>
       </tr>
       <tr>
@@ -189,5 +189,25 @@
         <td align="center">(1e-5, 1e5)</td>
       </tr>
     </table>
-
+    
   </div>
+  <sup><a name="fn1">1</a> It should be a valid kernel object, which inherits the base <code>Kernel</code> class of  
+  <code>sklearn.gaussian_process.kernels</code>. All supported kernel types are inherited from the <code>Kernel</code> 
+  class, so any kernel instances of those supported types are valid.</sup>
+
+  <sup><a name="fn2">2</a> Only for anisotropic cases. The length of this numpy array should be equal to the number of 
+  columns of <code>data_record</code> decremented by one. Here the <code>data_record</code> is the 3rd input value of 
+  <code>gpal_optimize()</code>.</sup>
+
+  <sup><a name="fn3">3</a> The allowed values for ‘metric’ parameter are specified in the following <a href=https://scikit-learn.org/stable/modules/generated/sklearn.gaussian_process.kernels.PairwiseKernel.html#sklearn.gaussian_process.kernels.PairwiseKernel, target="parent">link</a></sup>
+
+  <sup><a name="fn4">4</a> If a callable function is assigned for <code>metric</code>, the function is called on every pair 
+  of rows from <code>data_record[:, :-1]</code>. The return value should be a distance between the input pair.</sup>
+
+  <sup><a name="fn5">5</a> This parameter should be fed with a dictionary whose entries are passed as arguments to call the 
+  pairwise metric function. If metric is set to <code>"precomputed"</code> or a callable function, this parameter is ignored. 
+  </sup>
+
+  <sup><a name="fn6">6</a> Only for anisotropic cases. The length of this numpy array should be equal to the number of 
+  columns of <code>data_record</code> decremented by one. Here the <code>data_record</code> is the 3rd input value of 
+  <code>gpal_optimize()</code>.</sup>
