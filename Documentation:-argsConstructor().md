@@ -191,6 +191,12 @@
     </table>
     
   </div>
+
+`argsConstructor()` has two return values, each of which can directly be fed to the `kernel_types` and `kernel_arguments` parameter of the `GPRInstance()` function.
+
+
+
+
   <sup><a name="fn1">1</a> It should be a valid kernel object, which inherits the base <code>Kernel</code> class of  
   <code>sklearn.gaussian_process.kernels</code>. All supported kernel types are inherited from the <code>Kernel</code> 
   class, so any kernel instances of those supported types are valid.</sup>
