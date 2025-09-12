@@ -18,7 +18,7 @@
   A Gaussian Process regressor object. We can simply feed the regressor object returned from `GPRInstance()`.  
   <br>
 
-* `num_FS` 
+* `num_FS`  
   The number of feature stimuli to be optimized, which can be interpreted as (and theoretically corresponds to) the dimensionality of the GPAL algorithm. 
   Must be a positive integer. For example, in the `gpal_nlt.py` example, num_FS is set to 1 since there is only one feature stimulus (‘given_number’ of 
   the number-line task). In Appendix S5, `num_FS` is set to 2, considering that the code optimizes two feature stimuli, ‘given_number’ and ‘upper_bound’.  
@@ -40,8 +40,10 @@
   to generate starts from 5 and ends at 500 with the space of 15, the following code will do the job. 
 
   <div align="center">
-
-  `candidate_seq = sequence_with_interval(5, 500, 15)`
+  
+  ```
+  candidate_seq = sequence_with_interval(5, 500, 15)`
+  ```
 
   </div>
 
@@ -76,8 +78,10 @@
   One recommended way of generating a `callable` function is the lambda equation. To create a lambda equation, we can use the following form.
 
   <div align="center">
-  
-  `FUNC_NAME = lambda PARAMETERS: CONSTRAINT`
+
+  ```
+  FUNC_NAME = lambda PARAMETERS: CONSTRAINT
+  ```
 
   </div>  
 
