@@ -52,13 +52,15 @@
   2D array, with each row representing a single N-dimensional feature candidate.
 
   <div align="center">
-
-  `seq_1 = sequence_with_interval(...)`  
-  `seq_2 = sequence_with_interval(...)`  
+  
+  ```
+  seq_1 = sequence_with_interval(...)  
+  seq_2 = sequence_with_interval(...)  
   ...  
-  `seq_N = sequence_with_interval(...)`  
+  seq_N = sequence_with_interval(...)  
 
-  `grid = grid_with_sequences(seq_1, seq_2, ..., seq_N)`
+  grid = grid_with_sequences(seq_1, seq_2, ..., seq_N)
+  ```
 
   </div>
  
@@ -87,8 +89,10 @@
   
   <div align="center">
 
-  `mask_func = lambda X: X%2 == 0`<br>
-  `... = gpal_optimize(..., mask_func, ...)`
+  ```
+  mask_func = lambda X: X%2 == 0<br>
+  ... = gpal_optimize(..., mask_func, ...)
+  ```
 
   </div>  
 
@@ -96,8 +100,10 @@
 
   <div align="center">
 
-  `mask_func = lambda X1, X2, X3: X3 >= 0`<br>
-  `... = gpal_optimize(..., mask_func, ...)`
+  ```
+  mask_func = lambda X1, X2, X3: X3 >= 0<br>
+  ... = gpal_optimize(..., mask_func, ...)
+  ```
 
   </div>
 
@@ -106,8 +112,10 @@
 
   <div align="center">
 
-  `mask_func = lambad X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1`<br>
-  `... = gpal_optimize(..., mask_func, ...)`
+  ```
+  mask_func = lambad X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1<br>
+  ... = gpal_optimize(..., mask_func, ...)
+  ```
 
   </div>
 
@@ -137,7 +145,9 @@
 
 <div align="center">
 
-`result, gp_mean, gp_std, lml = gpal_optimize(...)`
+```
+result, gp_mean, gp_std, lml = gpal_optimize(...)
+```
 
 </div>
 
