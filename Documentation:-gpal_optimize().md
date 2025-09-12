@@ -158,7 +158,7 @@
   The value of the marginal posterior standard deviation associated with the optimal feature. Similar to `gp_mean`, it has a scalar type as well.  
   <br>
 
-* `lml`
+* `lml`  
   The log-marginal-likelihood value of the fitted kernel object. This is directly subject to minimization during the internal optimization process of the 
   Gaussian process regressor. 
    
