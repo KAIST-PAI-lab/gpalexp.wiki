@@ -42,7 +42,7 @@
   <div align="center">
   
   ```
-  candidate_seq = sequence_with_interval(5, 500, 15)`
+  candidate_seq = sequence_with_interval(5, 500, 15)
   ```
 
   </div>
@@ -94,7 +94,7 @@
   <div align="center">
 
   ```
-  mask_func = lambda X: X%2 == 0<br>
+  mask_func = lambda X: X%2 == 0
   ... = gpal_optimize(..., mask_func, ...)
   ```
 
@@ -105,7 +105,7 @@
   <div align="center">
 
   ```
-  mask_func = lambda X1, X2, X3: X3 >= 0<br>
+  mask_func = lambda X1, X2, X3: X3 >= 0
   ... = gpal_optimize(..., mask_func, ...)
   ```
 
@@ -117,7 +117,7 @@
   <div align="center">
 
   ```
-  mask_func = lambad X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1<br>
+  mask_func = lambad X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1
   ... = gpal_optimize(..., mask_func, ...)
   ```
 
