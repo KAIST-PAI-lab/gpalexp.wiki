@@ -32,8 +32,62 @@ Since the stimulus candidates of 2D GPAL are expressed as the points in an equal
 stimulus_list_1 = sequence_with_interval(5, 500, 5)
 stimulus_list_2 = sequence_with_interval(50, 500, 50)
 stimuli_grid = grid_with_sequences(stimulus_list_1, stimulus_list_2)
-'''
+```
 
 </div>
+
+Since `upper_bound` should be larger than or equal to `given_number`, we need to implement this constraint through `stimulus_masking_function` parameter of `gpal_optimize()`. It should contain two function parameters, with the first one representing the first stimulus feature (`given_number`) and the second one representing the second stimulus feature (`upper_bound`). Note that we do not need to carefully name the function parameters; some non-overlapping characters are sufficient. Therefore we will name them `X` and `Y`, and implement the constraint to be applied in the body. If we use the lambda equation, one example would be like the following.
+
+<div align="center">
+
+```
+mask_func = lambda X,Y: X <= Y
+```
+
+</div>
+
+`gpal_optimize` will internally apply `mask_func` to every stimulus candidate, extract valid ones (those satisfying the constraints), and use them as the final feasible candidates for a stimulus.   
+
+Now it’s time to call our `gpal_optimize()` function and obtain an optimal stimulus.
+
+<div align="center">
+
+```
+result, gp_mean, gp_std, lml = gpal_optimize(gpr, num_features, data_record, stimuli_grid, mask_func)
+```
+
+</div>
+
+The first return value of `gpal_optimize` is a list of values consisting of the optimal stimulus. This 2D GPAL scenario will return a list of length 2. We can retrieve the individual values corresponding to each stimulus feature, conduct the experiment, get the response, and record them as we've done in the main text.
+
+<div align="center">
+
+```
+given_number = int(result[0])
+upper_bound = int(result[1])
+
+response = show_and_get_response(given_number, visuals, upper_bound, ...)
+
+data_record[trial_idx][0] = given_number
+data_record[trial_idx][1] = upper_bound
+data_record[trial_idx][2] = response
+```
+
+</div>
+
+Finally, after the experiment, we need to specify the readable names for every stimulus feature.
+
+<div align="center">
+
+```
+results_df = pd.DataFrame(record_data, columns = ['given_number', 'upper_bound', 'response'])
+```
+
+</div>  
+
+To sum up, the whole code lines for 2D number-line task will look like the following.  
+<img width="770" height="1000" alt="image" src="https://github.com/user-attachments/assets/cf61d803-807d-426f-ba81-371a6b6b86e1" />
+
+
 
 
