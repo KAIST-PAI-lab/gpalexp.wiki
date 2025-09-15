@@ -10,4 +10,14 @@ $$k(x_{1}, x_{2}) = \text{ConstantKernel}(1.0) \cdot \text{RBF}(1.0) + \text{Whi
 </div>
 
 We can re-use the code Line 50, 76-77 in `gpal_nlt.py` file. We will assume that we’ve already created a GP regressor object named `gpr`.  
-<div> 
+<br>
+
+Since there are two stimulus features to optimize, `data_record` should include 20 rows and 3 columns. The first column will record `given_number`, and the second will record `upper_bound`. This is because we will presume that there is an imaginary 2D grid in the feature space and the x-axis corresponds to `given_number` and the y-axis corresponds to `upper_bound`. The last column will record the participant’s response. Note that it is perfectly allowed to record `given_number` in the second column and `upper_bound` in the first; then all stimulus records will be of format `(upper_bound, given_number)`. Conceptually, this is equivalent to applying reflection on 2D feature space, with respect to the line y=x. In Line 100 of gpal_nlt.py, `data_record` is defined. We can create appropriate `data_record` by simply setting the number of columns to 3, as the following code.
+
+<div align="center">
+
+<code>data_record = np.zeros((20, 3))</code>
+
+</div>
+
+Note that the above implementation can be expanded to support GPAL of arbitrary dimensions. For $$N$$-dimensional GPAL, the number of columns should be $$N+1$$. 
