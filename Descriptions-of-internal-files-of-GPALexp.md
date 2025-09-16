@@ -9,6 +9,7 @@ The overall directory structure of this package is like the following figure.
 <br>  
 
 Among those files, `LICENSE`, `pyproject.toml`, and `README.md` is required for releasing a package, and not relevant with the functionalities of GPALexp. Therefore, in this document, we will summarize the roles of each Python file (.py file). **Note that users do not need to explicitly access or modify these files.**  
+<br>
 
 * `__init__.py`
 
