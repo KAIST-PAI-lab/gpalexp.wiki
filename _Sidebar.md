@@ -1,6 +1,6 @@
 <h1>GPALexp</h1>
 
-<a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Main-Page">Main Page</a>
+<a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Home">Home</a>
 <h2>Basic Concepts</h2>
 <ul>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL))">Overall Descriptions of GP & GPAL"</a></li>
