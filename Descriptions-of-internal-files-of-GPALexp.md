@@ -1,5 +1,14 @@
 Users can access directly to the package folder and selectively import several internal functions if necessary. The whole package consists of 9 .py files.   
+The overall directory structure of this package is like the following figure.  
 <br>
+
+<div align="center">
+<img width="340" height="400" alt="image" src="https://github.com/user-attachments/assets/d78a3a85-2426-4d40-9b23-e475ba389ab6" />
+</div>  
+
+<br>  
+
+Among those files, `LICENSE`, `pyproject.toml`, and `README.md` is required for releasing a package, and not relevant with the functionalities of GPALexp. Therefore, in this document, we will summarize the roles of each Python file (.py file). **Note that users do not need to explicitly access or modify these files.**  
 
 * `__init__.py`
 
