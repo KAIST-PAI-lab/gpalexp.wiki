@@ -4,8 +4,8 @@ The GPALexp package can conduct GPAL by importing and calling internally impleme
 
 - The experiments must have stimulus feature(s) to be optimized, and each feature must take one of the possible discrete values defined as an evenly 
   spaced sequence. The number of stimulus features is the dimensionality of the GPAL. For the 1-dimensional case, the GPAL will be run on a 1D sequence of 
-  stimulus candidates. For $$N$$-dimensional cases (where $$N$$ > 1), the GPAL will be run on a N-dimensional discrete grid, which consists of candidates 
-  expressed as a $$N$$-dimensional vector.  
+  stimulus candidates. For $$N$$-dimensional cases (where $$N$$ > 1), the GPAL will be run on a $$N$$-dimensional discrete grid, which consists of 
+  candidates expressed as a $$N$$-dimensional vector.  
 
 <br>
 
