@@ -23,6 +23,5 @@ Currently we have 7 documentations, which can be accessed via the links below an
   * [2D GPAL example with 2D number-line task](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task)    
 <br>
 
-If there are any suggestions or problems regarding the GPALexp,  
-please feel free to contact Junyup Kim (ytrewq271828@alumni.kaist.ac.kr)
+If there are any suggestions or problems regarding the GPALexp, please feel free to contact Junyup Kim (ytrewq271828@alumni.kaist.ac.kr)
 
