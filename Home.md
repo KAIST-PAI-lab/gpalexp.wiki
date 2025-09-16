@@ -3,7 +3,7 @@ This wiki is designed to provide precise details on our GPALexp package.
 
 <img width="800" height="240" alt="25081110_trial_6_7" src="https://github.com/user-attachments/assets/476f079d-18b9-412f-9c20-1bfb06c1e9b0" />    
 
-Currently we have 7 documentations, which can be accessed via the links on the right side.
+Currently we have 7 documentations, which can be accessed via the links below and the sidebar on the right.
 
 * Basic concept of Gaussian Process & GPAL
   * [Overall Descriptions on GP and GPAL](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL))  
