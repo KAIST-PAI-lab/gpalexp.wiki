@@ -1,7 +1,9 @@
 ### Welcome to the GPALexp wiki!  
 This wiki is designed to provide precise details on our GPALexp package.
 
-<img width="800" height="240" alt="25081110_trial_6_7" src="https://github.com/user-attachments/assets/476f079d-18b9-412f-9c20-1bfb06c1e9b0" />    
+<img width="800" height="240" alt="25081110_trial_6_7" src="https://github.com/user-attachments/assets/476f079d-18b9-412f-9c20-1bfb06c1e9b0" />  
+<br>
+<br>   
 
 Currently we have 7 documentations, which can be accessed via the links below and the sidebar on the right.
 
@@ -20,5 +22,6 @@ Currently we have 7 documentations, which can be accessed via the links below an
   * [2D GPAL example with 2D number-line task](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task)  
 
 
-If there are any suggestions or problems regarding the GPALexp, feel free to contact Junyup Kim (ytrewq271828@alumni.kaist.ac.kr)
+If there are any suggestions or problems regarding the GPALexp,  
+please feel free to contact Junyup Kim (ytrewq271828@alumni.kaist.ac.kr)
 
