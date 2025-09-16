@@ -1,5 +1,5 @@
-Users can access directly to the package folder and selectively import several internal functions if necessary. The whole package consists of ##  .py files. 
-
+Users can access directly to the package folder and selectively import several internal functions if necessary. The whole package consists of 9 .py files.   
+<br>
 
 * `__init__.py`
 
@@ -31,15 +31,26 @@ This file includes functions for visualization. Users can import these functions
 This file contains additional functions for enhancing the utility of the GPAL process, including `argsConstructor()` function for constructing adequate arguments when creating a GPR object. Additionally, `sequence_with_interval()` and `grid_with_sequences()` help constructing a sequence and a grid of stimulus candidates, respectively.  
 <br>
 
+* `argparser.py`
+
+This file contains `argparser()` function, which can be utilized to set and modify default values of relevant parameters.  
+<br>
+
 * `nlt_example`
 
-    This directory includes two files, `gpal_nlt.py` and `nlt_setup.py`, which provide an example of applying GPAL in the experiment. Here we adopted the 1-dimensional number-line task.
-    <br>
-    *  `gpal_nlt.py`
+  This directory includes two files, `gpal_nlt.py` and `nlt_setup.py`, which provide an example of applying GPAL in the experiment. Here we adopted the 
+  1-dimensional number-line task.
+  <br>
+    
+  *  `gpal_nlt.py`
 
-    This file provides a minimal example experiment for applying GPAL design optimization. A simplified version of 1-dimensional   
-    number-line task is adopted. The step-by-step guide in the text is written based on this file.  
+  This file provides a minimal example experiment for applying GPAL design optimization. A simplified version of 1-dimensional   
+  number-line task is adopted. The step-by-step guide in the text is written based on this file.  
    
-    *  `nlt_setup.py`
+  *  `nlt_setup.py`
 
-    This file contains helper functions utilized in the example experiment. Users do not need to explicitly modify this file.
+  This file contains helper functions utilized in the example experiment. Users do not need to explicitly modify this file.
+
+  * `images/random_noise.png`
+
+  This figure is for the number-line task experiment, implemented with `gpal_nlt.py`. 
