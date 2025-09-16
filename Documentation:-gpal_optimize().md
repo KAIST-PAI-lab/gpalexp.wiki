@@ -7,8 +7,8 @@
 |gpr|`GaussianProcessRegressor`|no defaults|
 |num_FS|`int`|no defaults|
 |data_record|2D numpy array|no defaults|
-|feature_candidates|2D numpy array|no defaults|
-|feature_masking_function|`callable`|`None`|
+|stimulus_candidates|2D numpy array|no defaults|
+|stimulus_masking_function|`callable`|`None`|
 |return_stdev|`bool`|`True`|
 |return_covar|`bool`|`False`|
 
@@ -32,9 +32,9 @@
   `data_record` should have a shape of `(20, 4)`. The stimulus for the 9th trial can be accessed with `data_record[8]`.  
   <br>
 
-* `feature_candidates`  
-  A 2D numpy array holding feature candidates. Each row should contain a feature candidate, and the i-th column represents the i-th feature stimulus. Note 
-  that `feature_candidates` should be a 2D array even for 1-dimensional GPAL.  
+* `stimulus_candidates`  
+  A 2D numpy array holding stimulus candidates. Each row should contain a stimulus candidate, and the i-th column represents the i-th stimulus feature. 
+  Note that `stimulus_candidates` should be a 2D array even for 1-dimensional GPAL.  
 
   For 1-dimensional GPAL, users can generate an equally-spaced sequence of numbers with `sequence_with_interval()` function. For example, if the sequence 
   to generate starts from 5 and ends at 500 with the space of 15, the following code will do the job. 
@@ -67,12 +67,13 @@
   </div>
  
   <br>
-* `design_masking_function`
+* `stimulus_masking_function`
   
-  A callable function representing the constraints on the feature candidates. `gpal_optimize()` will automatically mask candidates that do not satisfy the 
-  constraints specified by this parameter. The constraints may include the lower bound (e.g. the third element of the coordinate must be strictly 
-  positive), upper bound (e.g. the first element must be smaller than 50), or masking out certain values (e.g. the second element must be an odd number.). 
-  `design_masking_function` will automatically apply the constraints and filter out invalid candidates. Note that the default value is set to None; if 
+  A callable function representing the constraints on the stimulus candidates. `gpal_optimize()` will automatically mask candidates that do not satisfy 
+  the constraints specified by this parameter. The constraints may include the lower bound (e.g. the third stimulus feature must be strictly 
+  positive), upper bound (e.g. the first stimulus feature must be smaller than 50), or masking out certain values (e.g. the second stimulus feature must 
+  be an odd number.). 
+  `stimulus_masking_function` will automatically apply the constraints and filter out invalid candidates. Note that the default value is set to None; if 
   there aren’t any explicit constraints to apply, we can just ignore this parameter.  
 
   One recommended way of generating a `callable` function is the lambda equation. To create a lambda equation, we can use the following form.
@@ -87,7 +88,7 @@
 
   The constraint code (specified in the right side of the colon) should always be `True` for valid candidates, and `False` otherwise. And the number of 
   parameters (which are specified in the left side of the colon after `lambda`) must match the dimensionality of the GPAL. Note that simple symbols such 
-  as `X1`, `X2`, `Y1`, `Y2` are sufficient. The i-th parameter will symbolize the i-th element of the feature candidate. 
+  as `X1`, `X2`, `Y1`, `Y2` are sufficient. The i-th parameter will symbolize the i-th stimulus feature of the candidates. 
 
   For example, if we want the candidates of 1D GPAL to be even numbers, we can apply the following masking function.
   
@@ -100,7 +101,7 @@
 
   </div>  
 
-  For multi-dimensional cases, if we want the third stimulus of the candidates to be non-negative, we can write the following constraint.  
+  For multi-dimensional cases, if we want the third feature of the candidates to be non-negative, we can write the following constraint.  
 
   <div align="center">
 
@@ -112,7 +113,7 @@
   </div>
 
   Moreover, it is possible to apply constraints associated with multiple dimensions. One example would be a 4-dimensional case, where we should confine 
-  the design candidates within a unit hypersphere. This can be implemented with the following code.
+  the stimulus candidates within a unit hypersphere. This can be implemented with the following code.
 
   <div align="center">
 
@@ -130,7 +131,7 @@
 * `return_stdev`
 
   A binary mask determining whether to retrieve posterior standard deviation in GP prediction. If set to `True`, the posterior standard deviation value 
-  for each element of `feature_candidates` will be returned as a numpy array, in addition to the array of posterior mean values.   
+  for each element of `stimulus_candidates` will be returned as a numpy array, in addition to the array of posterior mean values.   
 
   To conduct GPAL, `return_stdev` should be set to `True`. Having `True` as a default value, we do not need to specify it explicitly.  
   <br>
@@ -138,7 +139,7 @@
 * `return_covar`  
 
   A binary mask determining whether to retrieve posterior covariance matrix in GP prediction. If set to `True`, the posterior covariance matrices for each 
-  element of `feature_candidates` will be returned as a numpy array, in addition to the array of posterior mean values. 
+  element of `stimulus_candidates` will be returned as a numpy array, in addition to the array of posterior mean values. 
 
   Since it is not permitted to set both `return_stdev` and `return_covar` to `True`, `return_covar` should be `False` in order to conduct GPAL. Since it 
   is set to `False` by default, we do not need to explicitly specify it.  
@@ -157,19 +158,18 @@ result, gp_mean, gp_std, lml = gpal_optimize(...)
 
 * `result` 
  
-  A 1D list having optimal values for each feature stimuli. Here the optimal value corresponds to the elements of the optimal feature candidate, whose 
-  associated posterior standard deviation is the largest among all candidates. Its elements can be directly interpreted as the feature stimuli values for 
-  the next experiment trial.  
+  A 1D list having feature values of the optimal stimulus. Here the optimal stimulus corresponds to the candidate whose associated posterior standard 
+  deviation is the largest. Each element of `result` can be directly interpreted as the stimulus feature value for the next experiment trial.  
   <br>
 
 * `gp_mean`  
 
-  The value of the posterior mean function, associated with the optimal feature. Having a scalar type (namely, `float` in the Python generic type system), 
-  we don’t need to call the numpy `.item()` method or apply indexing.  
+  The value of the posterior mean function, associated with the optimal stimulus. Having a scalar type (namely, `float` in the Python generic type 
+  system), we don’t need to call the numpy `.item()` method or apply indexing.  
   <br>
 
 * `gp_std`  
-  The value of the marginal posterior standard deviation associated with the optimal feature. Similar to `gp_mean`, it has a scalar type as well.  
+  The value of the marginal posterior standard deviation associated with the optimal stimulus. Similar to `gp_mean`, it has a scalar type as well.  
   <br>
 
 * `lml`  
