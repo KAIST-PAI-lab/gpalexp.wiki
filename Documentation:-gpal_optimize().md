@@ -5,7 +5,7 @@
 |Parameter|Type|Default Value|
 |:-------:|:--:|:-----------:|
 |gpr|`GaussianProcessRegressor`|no defaults|
-|num_FS|`int`|no defaults|
+|num_features|`int`|no defaults|
 |data_record|2D numpy array|no defaults|
 |stimulus_candidates|2D numpy array|no defaults|
 |stimulus_masking_function|`callable`|`None`|
@@ -18,26 +18,28 @@
   A Gaussian Process regressor object. We can simply feed the regressor object returned from `GPRInstance()`.  
   <br>
 
-* `num_FS`  
-  The number of feature stimuli to be optimized, which can be interpreted as (and theoretically corresponds to) the dimensionality of the GPAL algorithm. 
-  Must be a positive integer. For example, in the `gpal_nlt.py` example, num_FS is set to 1 since there is only one feature stimulus (‘given_number’ of 
-  the number-line task). In Appendix S5, `num_FS` is set to 2, considering that the code optimizes two feature stimuli, ‘given_number’ and ‘upper_bound’.  
+* `num_features`  
+  The number of stimulus features to be optimized, which can be interpreted as (and theoretically corresponds to) the 
+  dimensionality of the GPAL algorithm. Must be a positive integer. For example, in the `gpal_nlt.py` example, num_features is set 
+  to 1 since there is only one stimulus feature (‘given_number’ of the number-line task). In Appendix S5, `num_features` is set to 
+  2, considering that the code optimizes two stimulus features, ‘given_number’ and ‘upper_bound’.  
   <br>
 
 * `data_record`  
-  A 2D numpy array recording feature stimuli values and participants’ responses collected so far. The GP regressor will be fitted based on it. 
-  `data_record` should have `(num_FS+1)` columns, such that the j-th column contains records of the j-th feature stimulus and the last column saving 
-  obtained responses. The number of rows should be equal to the index of the current trial decremented by one, with the i-th row having the design for 
-  trial #(i+1). For example, if there are three feature stimuli to be optimized and we need to determine the optimal stimulus for the 21st trial, 
-  `data_record` should have a shape of `(20, 4)`. The stimulus for the 9th trial can be accessed with `data_record[8]`.  
+  A 2D numpy array recording stimulus feature values and participants’ responses collected so far. The GP regressor will be fitted 
+  based on it. `data_record` should have `num_features+1` columns, such that the j-th column contains records of the j-th stimulus 
+  feature and the last column saving obtained responses. The number of rows should be equal to the index of the current trial 
+  decremented by one, with the i-th row having the design for trial #(i+1). For example, if there are three stimulus features to be 
+  optimized and we need to determine the optimal stimulus for the 21st trial, `data_record` should have a shape of `(20, 4)`. The 
+  stimulus for the 9th trial can be accessed with `data_record[8]`.  
   <br>
 
 * `stimulus_candidates`  
-  A 2D numpy array holding stimulus candidates. Each row should contain a stimulus candidate, and the i-th column represents the i-th stimulus feature. 
-  Note that `stimulus_candidates` should be a 2D array even for 1-dimensional GPAL.  
+  A 2D numpy array holding stimulus candidates. Each row should contain a stimulus candidate, and the i-th column represents the i-
+  th stimulus feature. Note that `stimulus_candidates` should be a 2D array even for 1-dimensional GPAL.  
 
-  For 1-dimensional GPAL, users can generate an equally-spaced sequence of numbers with `sequence_with_interval()` function. For example, if the sequence 
-  to generate starts from 5 and ends at 500 with the space of 15, the following code will do the job. 
+  For 1-dimensional GPAL, users can generate an equally-spaced sequence of numbers with `sequence_with_interval()` function. For 
+  example, if the sequence to generate starts from 5 and ends at 500 with the space of 15, the following code will do the job. 
 
   <div align="center">
   
