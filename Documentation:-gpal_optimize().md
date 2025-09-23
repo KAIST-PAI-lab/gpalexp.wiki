@@ -120,7 +120,7 @@
   <div align="center">
 
   ```
-  mask_func = lambad X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1
+  mask_func = lambda X, Y, Z, W: X**2+Y**2+Z**2+W**2 < 1
   ... = gpal_optimize(..., mask_func, ...)
   ```
 
