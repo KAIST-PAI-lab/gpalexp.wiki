@@ -12,6 +12,6 @@
 <h2>Supplementary Documentations</h2>
 <ul>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S1.%20Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">S1. Overall Descriptions of GP & GPAL</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S2.-Descriptions-of-internal-files-of-GPALexp">S2. Internal Files</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL with 2D NLT</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S2.-Descriptions-of-internal-files-of-GPALexp">S2. Internal Files of GPALexp</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL Example with 2D NLT</a></li>
 </ul>
