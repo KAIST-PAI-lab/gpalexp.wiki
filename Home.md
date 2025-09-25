@@ -5,23 +5,22 @@ This wiki is designed to provide precise details on our GPALexp package.
 <br>
 <br>   
 
-Currently we have 7 documentations, which can be accessed via the links below and the sidebar on the right.  
-<br>
+Currently we have 6 documentations, which can be accessed via the links below and the sidebar on the right.  
+<br>  
 
-* Basic concept of Gaussian Process & GPAL
-  * [Overall Descriptions on GP and GPAL](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL))  
+<h2>Documentations on corefunctions</h2>
+<ul>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-Documentation:-GPRInstance()">1. Documentation: GPRInstance()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation:-gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-Documentation:-argsConstructor()">3. Documentation: argsConstructor()</a></li>
+</ul>  
 
-* Overview of the contents of GPALexp
-  * [Descriptions of internal files](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Descriptions-of-internal-files-of-GPALexp)
+<h2>Supplementary Documentations</h2>
+<ul>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S1.%20Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">S1. Overall Descriptions of GP & GPAL</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S2.-Descriptions-of-internal-files-of-GPALexp">S2. Internal Files of GPALexp</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL Example with 2D NLT</a></li>
+</ul>
 
-* Documentation on core functions
-  * [Documentation: `GPRInstance()`](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-GPRInstance())
-  * [Documentation: `argsConstructor()`](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-argsConstructor())
-  * [Documentation: `gpal_optimize()`](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-gpal_optimize())
-
-* Example scenario
-  * [2D GPAL example with 2D number-line task](https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task)    
-<br>
-
-If there are any suggestions or problems regarding the GPALexp, please feel free to contact Junyup Kim (ytrewq271828@alumni.kaist.ac.kr)
+If there are any suggestions or problems regarding the GPALexp and this wiki, please feel free to contact Junyup Kim (ytrewq271828@kaist.ac.kr)
 
