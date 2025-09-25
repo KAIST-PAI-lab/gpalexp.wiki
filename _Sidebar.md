@@ -1,24 +1,17 @@
 <h1>GPALexp</h1>
 
 <a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Home">Home</a>
-<h2>Basic Concepts</h2>
-<ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">S1. Overall Descriptions of GP & GPAL</a></li>
-</ul>
 
-<h2>Contents of GPALexp</h2>
+<h2>Documentations on built-in functions</h2>
 <ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Descriptions-of-internal-files-of-GPALexp">Internal Files</a></li>
-</ul>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-GPRInstance()">#1. Documentation: GPRInstance()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-gpal_optimize()">#2. Documentation: gpal_optimize()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-argsConstructor()">#3. Documentation: argsConstructor()</a></li>
+</ul>  
 
-<h2>Documentation on built-in functions</h2>
+<h2>Supplementary Documentations</h2>
 <ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-GPRInstance()">How to: GPRInstance()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-argsConstructor()">How to: argsConstructor()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-gpal_optimize()">How to: gpal_optimize()</a></li>
-</ul>
-
-<h2>Example Scenario</h2>
-<ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">2D GPAL with 2D NLT</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">#S1. Overall Descriptions of GP & GPAL</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Descriptions-of-internal-files-of-GPALexp">#S2. Internal Files</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">#S3. 2D GPAL with 2D NLT</a></li>
 </ul>
