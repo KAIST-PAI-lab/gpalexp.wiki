@@ -4,14 +4,14 @@
 
 <h2>Documentations on built-in functions</h2>
 <ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-GPRInstance()">#1. Documentation: GPRInstance()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-gpal_optimize()">#2. Documentation: gpal_optimize()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Documentation:-argsConstructor()">#3. Documentation: argsConstructor()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-Documentation:-GPRInstance()">1. Documentation: GPRInstance()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation:-gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-Documentation:-argsConstructor()">3. Documentation: argsConstructor()</a></li>
 </ul>  
 
 <h2>Supplementary Documentations</h2>
 <ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">#S1. Overall Descriptions of GP & GPAL</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Descriptions-of-internal-files-of-GPALexp">#S2. Internal Files</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">#S3. 2D GPAL with 2D NLT</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S1.%20Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)>S1. Overall Descriptions of GP & GPAL</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S2.-Descriptions-of-internal-files-of-GPALexp">S2. Internal Files</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL with 2D NLT</a></li>
 </ul>
