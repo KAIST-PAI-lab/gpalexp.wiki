@@ -8,7 +8,7 @@ This wiki is designed to provide precise details on our GPALexp package.
 Currently we have 6 documentations, which can be accessed via the links below and the sidebar on the right.  
 <br>  
 
-<h2>Documentations on corefunctions</h2>
+<h2>Documentations on core functions</h2>
 <ul>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-Documentation:-GPRInstance()">1. Documentation: GPRInstance()</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation:-gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
