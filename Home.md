@@ -19,7 +19,7 @@ Currently we have 6 documentations, which can be accessed via the links below an
 <ul>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S1.%20Overall-Descriptions-on-Gaussian-Process-(GP)-and-Gaussian-Process-Active-Learning-(GPAL)">S1. Overall Descriptions of GP & GPAL</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S2.-Descriptions-of-internal-files-of-GPALexp">S2. Internal Files of GPALexp</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-Example:-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL Example with 2D NLT</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/S3.-2D-GPAL-optimization,-with-the-2D-number-line-task.">S3. 2D GPAL Example with 2D NLT</a></li>
 </ul>  
 <br> 
 If there are any suggestions or problems regarding the GPALexp and this wiki, please feel free to contact Junyup Kim (ytrewq271828@kaist.ac.kr)
