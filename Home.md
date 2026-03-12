@@ -10,9 +10,9 @@ Currently we have 6 documentations, which can be accessed via the links below an
 
 <h2>Documentations on core functions</h2>
 <ul>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-GPRInstance()">1. GPRInstance()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
-  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-argsConstructor()">3. Documentation: argsConstructor()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-GPRInstance()">1. Documentation: GPRInstance()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation: gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-Documentation: argsConstructor()">3. Documentation: argsConstructor()</a></li>
 </ul>  
 
 <h2>Supplementary Documentations</h2>
