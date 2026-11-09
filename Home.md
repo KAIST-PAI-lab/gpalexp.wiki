@@ -1,11 +1,11 @@
 ### Welcome to the GPALexp wiki!  
 This wiki is designed to provide precise details on our GPALexp package.
 
-<img width="800" height="240" alt="25081110_trial_6_7" src="https://github.com/user-attachments/assets/476f079d-18b9-412f-9c20-1bfb06c1e9b0" />  
+<img width="800" height="240" alt="home_figure" src="https://github.com/user-attachments/assets/038755ac-b37d-44cd-bb70-b12ac37e4f7b" />  
 <br>
 <br>   
 
-Currently we have 6 documentations, which can be accessed via the links below and the sidebar on the right.  
+Currently we have 10 documentations, which can be accessed via the links below and the sidebar on the right.  
 <br>  
 
 <h2>Documentations on core functions</h2>
@@ -13,6 +13,8 @@ Currently we have 6 documentations, which can be accessed via the links below an
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-Documentation: GPRInstance()">1. Documentation: GPRInstance()</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation: gpal_optimize()">2. Documentation: gpal_optimize()</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-Documentation: argsConstructor()">3. Documentation: argsConstructor()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/5.-Documentation: gpal_monotonic()">5. Documentation: gpal_monotonic()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/6.-Documentation: gpal_outlier()">6. Documentation: gpal_outlier()</a></li>
 </ul>  
 
 <h2>Supplementary Documentations</h2>
