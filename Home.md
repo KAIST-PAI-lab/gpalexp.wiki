@@ -1,7 +1,7 @@
 ### Welcome to the GPALexp wiki!  
 This wiki is designed to provide precise details on our GPALexp package.
 
-<img width="800" height="240" alt="home_figure" src="https://github.com/user-attachments/assets/038755ac-b37d-44cd-bb70-b12ac37e4f7b" />  
+<img width="810" height="270" alt="home_figure" src="https://github.com/user-attachments/assets/038755ac-b37d-44cd-bb70-b12ac37e4f7b" />  
 <br>
 <br>   
 
