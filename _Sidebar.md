@@ -7,6 +7,7 @@
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/1.-Documentation: GPRInstance()">1. GPRInstance()</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/2.-Documentation: gpal_optimize()">2. gpal_optimize()</a></li>
   <li><a href="https://github.com/KAIST-PAI-lab/GPALexp/wiki/3.-Documentation: argsConstructor()">3. argsConstructor()</a></li>
+  <li><a href="https://github.com/KAIST-PAI-lab/gpalexp/wiki/5.-Documentation:-gpal_monotonic()">5. gpal_monotonic()</a></li>
 </ul>  
 
 <h2>Supplementary Documentations</h2>
